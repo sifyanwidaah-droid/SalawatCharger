@@ -10,7 +10,8 @@
 - عداد يومي وإجمالي للصلوات مع زر للتجربة الفورية.
 
 ## تحميل التطبيق (APK)
-يمكنك تحميل ملف `app-debug.apk` مباشرة من صفحة **Releases** في هذا المستودع وتثبيته على هاتفك الأندرويد.
+يمكنك تحميل ملف التطبيق الجاهز للتثبيت مباشرة من هنا:
+- [تحميل SalawatCharger-v1.0.0.apk](https://github.com/sifyanwidaah-droid/SalawatCharger/raw/main/release/SalawatCharger-v1.0.0.apk)
 
 ## البناء محليًا
 افتح المشروع في **Android Studio** أو نفّذ الأمر:
