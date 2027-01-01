@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">صلِّ على النبي</string>
+    <string name="notif_channel_monitor">مراقبة الشاحن</string>
+    <string name="notif_channel_monitor_desc">إشعار دائم لمتابعة توصيل الشاحن وتشغيل الصلاة على النبي ﷺ</string>
+    <string name="notif_channel_salawat">تنبيه الصلاة على النبي</string>
+    <string name="notif_channel_salawat_desc">إشعار يظهر عند توصيل الشاحن للصلاة على النبي ﷺ</string>
+    <string name="monitor_notif_title">صلِّ على النبي ﷺ</string>
+    <string name="monitor_notif_text">التطبيق يعمل بالخلفية وينتظر توصيل الشاحن</string>
+</resources>
